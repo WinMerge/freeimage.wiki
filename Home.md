@@ -1,1 +1,1 @@
-FreeImage wiki page.
+Welcome to the freeimage wiki page!
